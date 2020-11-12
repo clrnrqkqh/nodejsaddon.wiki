@@ -44,7 +44,7 @@
 4. 호출된 메소드는 **LibUv**에 의해 동기 또는 비동기로 수행된다.
 5. **Native Extention**은 **V8**의 메소드를 사용하면서 **Node.JS**와 통신한다.
 
-
+![이미지](clrnrqkqh/nodejsaddon/image/native extention1.jpg)
 **Native Extention**을 작성하기 위한 환경을 세팅하는 것은 그렇게 어려운 일이 아닙니다. 
 Node.JS 레포지터리에 있는 deps폴더를 살펴보면 V8이라는 폴더가 무게감있게 자리잡고 있고, 
 이 안에 있는 include폴더를 외부 라이브러리 디렉토리로 지정하면 V8의 모든 헤더파일을 사용할 수 있습니다.
