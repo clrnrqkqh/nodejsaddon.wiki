@@ -5,7 +5,7 @@
 >
  
 ### **구성요소**
-> Native Extention >에 대해 설명하기에 앞서, 먼저 Node.JS가 어떻게 구성되어 있는지에 대해 알아야 합니다.
+> **Native Extention** 에 대해 설명하기에 앞서, 먼저 **Node.JS**가 어떻게 구성되어 있는지에 대해 알아야 합니다.
 
 * **JavaScript**
  > Node.JS**에서 실행가능한 프로그래밍 언어입니다.
