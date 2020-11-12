@@ -1,5 +1,5 @@
 # **NodeJS C++ Addon 설명**
-> > > > > > > > >  nodejs 사이트 링크
+ nodejs 사이트 링크
 <a href="https://nodejs.org/en/docs/" ><img src="https://github.com/clrnrqkqh/nodejsaddon/blob/main/image/nodejs_logo.svg" width="200" height="200"></a>
   
 > 
@@ -185,8 +185,10 @@ npm install -g windows-build-tools
 > **노드 패키지 (글로벌 또는 개발 의존으로 설치해야 합니다):**
 
 여기서는 글로벌로 설치하겠습니다.
-* node-gyp
-```
+* node-gyp    (gyp=**G**enerate **Y**our **P**rojects)
+[문서링크](https://gyp.gsrc.io/docs/UserDocumentation.md)
+
+```sh
 npm install -g node-gyp
 ```
 
