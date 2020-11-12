@@ -165,11 +165,11 @@ npm install -g node-gyp
 ```
 
 >> _**노드 패키지 (프로젝트 안에 로컬로 설치해야 합니다) :**_
-* bindings
-* node-addon-api
+> * bindings
+> * node-addon-api
 
 >> _**개발 시작하기 **_
-최종적으로는 아래와 같은 형태가 되어야 합니다.
+> 최종적으로는 아래와 같은 형태가 되어야 합니다.
 
 ```
 root
@@ -271,7 +271,7 @@ const str = addon.sayHi();
 console.log(str);
 ```
 
->> _**(옵션) CMake로 빌드하기**_
+_**(옵션) CMake로 빌드하기**_
 > 이제는 굳이 node-gyp를 사용하지 않더라도, cmake를 통해 NAPI를 빌드할 수 있습니다.
 
 1. 먼저 아래의 도구들을 설치해주세요.
