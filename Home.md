@@ -44,7 +44,7 @@
 4. 호출된 메소드는 **LibUv**에 의해 동기 또는 비동기로 수행된다.
 5. **Native Extention**은 **V8**의 메소드를 사용하면서 **Node.JS**와 통신한다.
 
-![NativeExtention이 수행되는 순서](../../blob/main/image/native%20extention1.jpg)
+![NativeExtention이 수행되는 순서](https://github.com/clrnrqkqh/nodejsaddon/blob/main/image/native%20extention1.jpg)
 
 
 **Native Extention**을 작성하기 위한 환경을 세팅하는 것은 그렇게 어려운 일이 아닙니다. 
@@ -66,7 +66,7 @@ Node.JS 레포지터리에 있는 deps폴더를 살펴보면 V8이라는 폴더�
 
 > 즉, 새로운 V8버전에서는 기존의 라이브러리가 동작하지 않게 될 가능성이 매우 높다는 것입니다.
 
-이미지
+![Native Extention의 모형도](https://github.com/clrnrqkqh/nodejsaddon/blob/main/image/native%20extention2.jpg)
 
 _위의 문제를 해결하기 위해 **NAN**이 등장하였는데, 이것은 바로 다음 장에서 설명합니다._
 
@@ -94,7 +94,7 @@ _위의 문제를 해결하기 위해 **NAN**이 등장하였는데, 이것은 �
 >
 > 이것은 버전 호환성이 깨진다는 것을 의미하기 때문에, 개발자가 설정한 V8 버전을 사용하지 않는 사용자는 반드시 에러가 발생합니다.
 
-이미지 추가
+![NAN을 사용하면 발생하는 버전호환성 이슈](https://github.com/clrnrqkqh/nodejsaddon/blob/main/image/native%20extention3.jpg)
 
 >
 > ## N-API
@@ -129,7 +129,7 @@ _위의 문제를 해결하기 위해 **NAN**이 등장하였는데, 이것은 �
 > 이것이 V8의 밑바닥을 추상화Abstraction of the underlying JavaScript engine하는 것의 의미이고, 
 > **N-API의 기본 원리이며, Node.JS에 빌트인된 이유입니다.**
 
-이미지 추가
+![N-API모형도](https://github.com/clrnrqkqh/nodejsaddon/blob/main/image/n-api.jpg)
 
 ### **NAN와 비교하기**
 위에서 나온 N-API와 NAN의 특징을 짤막하게 정리하겠습니다.
