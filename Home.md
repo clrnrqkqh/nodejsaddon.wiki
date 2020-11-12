@@ -44,7 +44,7 @@
 4. 호출된 메소드는 **LibUv**에 의해 동기 또는 비동기로 수행된다.
 5. **Native Extention**은 **V8**의 메소드를 사용하면서 **Node.JS**와 통신한다.
 
-![NativeExtention이 수행되는 순서](https://github.com/clrnrqkqh/nodejsaddon/blob/master/image/native%20extention1.jpg)
+![NativeExtention이 수행되는 순서](https://github.com/clrnrqkqh/nodejsaddon/blob/main/image/native%20extention1.jpg)
 
 
 **Native Extention**을 작성하기 위한 환경을 세팅하는 것은 그렇게 어려운 일이 아닙니다. 
