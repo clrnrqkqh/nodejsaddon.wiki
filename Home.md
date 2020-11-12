@@ -1,8 +1,10 @@
 # **NodeJS C++ Addon 설명**
-
+> > > > > > > > >  nodejs 사이트 링크
+<a href="https://nodejs.org/en/docs/" ><img src="https://github.com/clrnrqkqh/nodejsaddon/blob/main/image/nodejs_logo.svg" width="200" height="200"></a>
+  
 > 
 > ## Node.JS Foundation
->
+> 
  
 ### **구성요소**
 > **Native Extention** 에 대해 설명하기에 앞서, 먼저 **Node.JS**가 어떻게 구성되어 있는지에 대해 알아야 합니다.
@@ -44,6 +46,8 @@
 4. 호출된 메소드는 **LibUv**에 의해 동기 또는 비동기로 수행된다.
 5. **Native Extention**은 **V8**의 메소드를 사용하면서 **Node.JS**와 통신한다.
 
+**fs**란=**f**ile **s**ystem 약어
+
 ![NativeExtention이 수행되는 순서](https://github.com/clrnrqkqh/nodejsaddon/blob/main/image/native%20extention1.jpg)
 
 
@@ -70,7 +74,7 @@ Node.JS 레포지터리에 있는 deps폴더를 살펴보면 V8이라는 폴더�
 
 _위의 문제를 해결하기 위해 **NAN**이 등장하였는데, 이것은 바로 다음 장에서 설명합니다._
 
-## NAN
+## NAN (**N**ative **A**bstractions for **N**ode.js)
  
 ### **문제해결?**
 위와같은 문제를 해결하기 위해 추상화된 Native ExtentionNative Abstractions for Node가 만들어졌습니다. 인터페이스에 가까운 형식으로 추상화를 지원하는데, 절대 바뀌지 않을 인터페이스를 정한 뒤에, 각 V8버전에 맞춘 NAN가 만들어지는 식입니다.
@@ -97,7 +101,7 @@ _위의 문제를 해결하기 위해 **NAN**이 등장하였는데, 이것은 �
 ![NAN을 사용하면 발생하는 버전호환성 이슈](https://github.com/clrnrqkqh/nodejsaddon/blob/main/image/native%20extention3.jpg)
 
 >
-> ## N-API
+> ## N-API [https://nodejs.org/api/n-api.html#n_api_n_api](nodejs 문서)
 >
 
 ### **문제종결**
