@@ -105,7 +105,10 @@ _위의 문제를 해결하기 위해 **NAN**이 등장하였는데, 이것은 �
 > 2016년에 논의되었고, 2017년에 실험적으로 운용되었으며, 2018년에 이르러서야 정식으로 출시되었습니다. 
 > Node.JS의 초창기부터 함께해온 NAN와 비교하면 엄청난 후발주자가 아닐 수 없습니다.
 > 
-> 하지만 NAN와 달리 N-API는 Node.JS자체에 포함되어 있으며, 바이너리 수준에서 호환성을 유지시켜주는 ABIApplication Binary Interface라는 것이 엄청난 장점입니다. > 한번 N-API를 사용하여 컴파일된 DLL파일은 바이너리 호환성Binary Compatibility를 지니기때문에, 몇 년이 지나도 최신버전에서 안정적으로 동작할 수 있음을 보장하기 > 때문입니다.
+> 하지만 NAN와 달리 N-API는 Node.JS자체에 포함되어 있으며, 
+> 바이너리 수준에서 호환성을 유지시켜주는 ABIApplication Binary Interface라는 것이 엄청난 장점입니다.
+> 한번 N-API를 사용하여 컴파일된 DLL파일은 바이너리 호환성Binary Compatibility를 지니기때문에, 
+> 몇 년이 지나도 최신버전에서 안정적으로 동작할 수 있음을 보장하기 > 때문입니다.
 > 
 > 또한 NAN보다 더 직관적인 인터페이스를 채택하고, Node-Addon-API라고 불리는 C++ 프로그래머를 위한 래핑 버전까지 제공합니다. 
 > 물론 NAN도 C++래핑을 지원하지만 Node-Addon-API가 훨씬 더 사용하기 쉽습니다. 
@@ -127,6 +130,7 @@ _위의 문제를 해결하기 위해 **NAN**이 등장하였는데, 이것은 �
 > V8코드도 N-API를 사용하고, 우리가 작성할 C/C++코드도 N-API를 사용하기 때문에, 
 > 새로운 V8이 나오더라도 그 엔진이 N-API를 사용하도록 노드팀이 재설계해준다면, 우리는 아무것도 할 필요가 없어지는 것이죠. 
 > 이것이 V8의 밑바닥을 추상화Abstraction of the underlying JavaScript engine하는 것의 의미이고, 
+> 
 > **N-API의 기본 원리이며, Node.JS에 빌트인된 이유입니다.**
 
 ![N-API모형도](https://github.com/clrnrqkqh/nodejsaddon/blob/main/image/n-api.jpg)
