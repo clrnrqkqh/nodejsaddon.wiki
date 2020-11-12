@@ -1,6 +1,8 @@
 # **NodeJS C++ Addon 설명**
 
-## Node.JS Foundation
+> 
+> ## Node.JS Foundation
+>
  
 ### **구성요소**
 Native Extention에 대해 설명하기에 앞서, 먼저 Node.JS가 어떻게 구성되어 있는지에 대해 알아야 합니다.
@@ -24,12 +26,17 @@ Native Extention에 대해 설명하기에 앞서, 먼저 Node.JS가 어떻게 �
 정적 링크 라이브러리들을 사용하여 Node.JS를 구현합니다. fs, os, buffer, assert같은 빌트인 모듈도 포함됩니다.
 
 ## **익스텐션이란?**
-* **동작방식**
-Node.JS는 결국 V8 엔진에 의하여 동작하기 때문에, Node.JS가 의존하는 V8엔진의 헤더와 소스코드를 그대로 사용하여 코드를 작성하면, Node.JS에서 사용가능한 C/C++코드가 완성됩니다.
+**동작방식**
+> Node.JS는 결국 V8 엔진에 의하여 동작하기 때문에, Node.JS가 의존하는 V8엔진의 헤더와 소스코드를 그대로 사용하여 코드를 작성하면,
+> Node.JS에서 사용가능한 C/C++코드가 완성됩니다.
 
-이렇게 완성된 C/C++코드를 포함시켜 Node.JS를 다시 컴파일해도 상관이 없지만, 일반적으로는 동적 링크 라이브러리Dynamically Linked Library, DLL의 형태로 컴파일한 뒤 require()함수를 사용하여 동적으로 불러오는 방식을 취하며, 이렇게 만들어진 DLL을 Native Extention이라고 합니다.
+> 이렇게 완성된 C/C++코드를 포함시켜 Node.JS를 다시 컴파일해도 상관이 없지만, 
+> 일반적으로는 동적 링크 라이브러리Dynamically Linked Library, DLL의 형태로 컴파일한 뒤 require()함수를 사용하여 동적으로 불러오는 방식을 취하며, 
+> 이렇게 만들어진 DLL을 Native Extention이라고 합니다.
 
 구체적으로 Native Extention이 작동하는 방식은 다음과 같습니다.
+***
+
 
 1. _**fs**_ 모듈의 핵심 구현은 _**C언어**_로 구현된 _**Native Extention**_에 담겨있다.
 2. _**Native Extention**_를 메모리에 바인딩하여 _**fs **_모듈을 사용할 준비를 마친다.
