@@ -5,7 +5,7 @@
 >
  
 ### **구성요소**
-Native Extention에 대해 설명하기에 앞서, 먼저 Node.JS가 어떻게 구성되어 있는지에 대해 알아야 합니다.
+> Native Extention >에 대해 설명하기에 앞서, 먼저 Node.JS가 어떻게 구성되어 있는지에 대해 알아야 합니다.
 
 * **JavaScript**
  > Node.JS**에서 실행가능한 프로그래밍 언어입니다.
@@ -23,7 +23,7 @@ Native Extention에 대해 설명하기에 앞서, 먼저 Node.JS가 어떻게 �
 > Node.JS가 어떤 라이브러리를 사용하는지 궁금하다면 Node.JS 레포지터리에 있는 deps폴더를 살펴보세요.
 
 * **Node.JS 핵심 구현**
-정적 링크 라이브러리들을 사용하여 Node.JS를 구현합니다. fs, os, buffer, assert같은 빌트인 모듈도 포함됩니다.
+> 정적 링크 라이브러리들을 사용하여 Node.JS를 구현합니다. fs, os, buffer, assert같은 빌트인 모듈도 포함됩니다.
 
 ## **익스텐션이란?**
 **동작방식**
@@ -38,11 +38,11 @@ Native Extention에 대해 설명하기에 앞서, 먼저 Node.JS가 어떻게 �
 ***
 
 
-1. _**fs**_ 모듈의 핵심 구현은 _**C언어**_로 구현된 _**Native Extention**_에 담겨있다.
-2. _**Native Extention**_를 메모리에 바인딩하여 _**fs **_모듈을 사용할 준비를 마친다.
-3. _**fs**_ 모듈이 _**require**_되고, _**Native Extension**_의 메소드를 호출한다.
-4. 호출된 메소드는 _**LibUv**_에 의해 동기 또는 비동기로 수행된다.
-5. _**Native Extention**_은 _**V8**_의 메소드를 사용하면서 _**Node.JS**_와 통신한다.
+1. **fs** 모듈의 핵심 구현은 **C언어**로 구현된 **Native Extention**에 담겨있다.
+2. **Native Extention**를 메모리에 바인딩하여 **fs **모듈을 사용할 준비를 마친다.
+3. **fs** 모듈이 **require**되고, **Native Extension**의 메소드를 호출한다.
+4. 호출된 메소드는 **LibUv**에 의해 동기 또는 비동기로 수행된다.
+5. **Native Extention**은 **V8**의 메소드를 사용하면서 **Node.JS**와 통신한다.
 
 
 **Native Extention**을 작성하기 위한 환경을 세팅하는 것은 그렇게 어려운 일이 아닙니다. Node.JS 레포지터리에 있는 deps폴더를 살펴보면 V8이라는 폴더가 무게감있게 자리잡고 있고, 이 안에 있는 include폴더를 외부 라이브러리 디렉토리로 지정하면 V8의 모든 헤더파일을 사용할 수 있습니다.
