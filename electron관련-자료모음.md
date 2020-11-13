@@ -1,6 +1,4 @@
-#   Electron & Nodejs 관련 자료집
-
-## **NodeJS C++ Addon 설명**
+# **NodeJS C++ Addon 설명**
  nodejs 사이트 링크
 <a href="https://nodejs.org/en/docs/" ><img src="https://github.com/clrnrqkqh/nodejsaddon/blob/main/image/nodejs_logo.svg" width="200" height="200"></a>
   
