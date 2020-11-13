@@ -13,9 +13,9 @@ CMake, CMake tools 확장팩 필요
 * [CMake kits](https://github.com/microsoft/vscode-cmake-tools/blob/develop/docs/kits.md)
 
 visual studio 관련 개발 종류 나열
-아래 패스에 cmake-tools-kits 정의됨
+아래 패스에 **cmake-tools-kits.json** 파일이 정의됨
 ```sh
-C:\Users\XXX\AppData\Local\CMakeTools\**cmake-tools-kits.json**
+C:\Users\XXX\AppData\Local\CMakeTools\cmake-tools-kits.json
 ```
 
 ```sh
