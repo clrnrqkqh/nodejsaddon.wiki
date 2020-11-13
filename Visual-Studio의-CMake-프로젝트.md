@@ -6,8 +6,6 @@
 CEF 프로젝트 개발시에 cef 원본 빌드 하기 위해서 필요정보
 CMake, CMake tools 확장팩 필요
 
-***
-
 **Visual Studio code에서 CMake 사용하기 위한 확장팩**
 
 아래 사이트 기능 정의
@@ -16,7 +14,9 @@ CMake, CMake tools 확장팩 필요
 
 visual studio 관련 개발 종류 나열
 아래 패스에 cmake-tools-kits 정의됨
+```sh
 C:\Users\XXX\AppData\Local\CMakeTools\**cmake-tools-kits.json**
+```
 
 ```sh
 [
