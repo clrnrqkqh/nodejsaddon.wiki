@@ -358,6 +358,7 @@ cmake-js compile
 > 
 > ****참고자료****
 > 
+[vs code에서 addon  디버그 하는 방법](https://medium.com/@a7ul/debugging-nodejs-c-addons-using-vs-code-27e9940fc3ad)
 
 ****기본원리 참고****
 > [https://www.slideshare.net/nasottola/next-generation-napi](https://www.slideshare.net/nasottola/next-generation-napi)
